@@ -1,0 +1,393 @@
+[
+  {
+    "id": "2212.10156",
+    "category": "自动驾驶",
+    "institution": "上海人工智能实验室、武汉大学、商汤研究院",
+    "title": "Planning-oriented Autonomous Driving",
+    "short": "UniAD",
+    "year": 2022,
+    "path": "自动驾驶/UniAD.md"
+  },
+  {
+    "id": "2303.12077",
+    "category": "自动驾驶",
+    "institution": "华中科技大学、地平线",
+    "title": "VAD: Vectorized Scene Representation for Efficient Autonomous Driving",
+    "short": "VAD",
+    "year": 2023,
+    "path": "自动驾驶/VAD.md"
+  },
+  {
+    "id": "2309.17080",
+    "category": "自动驾驶",
+    "institution": "Wayve",
+    "title": "GAIA-1: A Generative World Model for Autonomous Driving",
+    "short": "GAIA-1",
+    "year": 2023,
+    "path": "自动驾驶/GAIA-1.md"
+  },
+  {
+    "id": "2503.20523",
+    "category": "自动驾驶",
+    "institution": "Wayve",
+    "title": "GAIA-2: A Controllable Multi-View Generative World Model for Autonomous Driving",
+    "short": "GAIA-2",
+    "year": 2025,
+    "path": "自动驾驶/GAIA-2.md"
+  },
+  {
+    "id": "2507.00603",
+    "category": "自动驾驶",
+    "institution": "中国科学院自动化研究所、理想汽车、鹏城实验室等",
+    "title": "World4Drive: End-to-End Autonomous Driving via Intention-aware Physical Latent World Model",
+    "short": "World4Drive",
+    "year": 2025,
+    "path": "自动驾驶/World4Drive.md"
+  },
+  {
+    "id": "2511.00088",
+    "category": "自动驾驶",
+    "institution": "NVIDIA",
+    "title": "Alpamayo-R1: Bridging Reasoning and Action Prediction for Generalizable Autonomous Driving in the Long Tail",
+    "short": "Alpamayo-R1",
+    "year": 2025,
+    "path": "自动驾驶/Alpamayo-R1.md"
+  },
+  {
+    "id": "2606.03159",
+    "category": "自动驾驶",
+    "institution": "NVIDIA",
+    "title": "NVIDIA OmniDreams: Real-Time Generative World Model for Closed-Loop Autonomous Vehicle Simulation",
+    "short": "OmniDreams",
+    "year": 2026,
+    "path": "自动驾驶/OmniDreams.md"
+  },
+  {
+    "id": "1903.11027",
+    "category": "自动驾驶",
+    "institution": "nuTonomy（Aptiv）",
+    "title": "nuScenes: A multimodal dataset for autonomous driving",
+    "short": "nuScenes",
+    "year": 2019,
+    "path": "自动驾驶/nuScenes.md"
+  },
+  {
+    "id": "1912.04838",
+    "category": "自动驾驶",
+    "institution": "Waymo、Google",
+    "title": "Scalability in Perception for Autonomous Driving: Waymo Open Dataset",
+    "short": "Waymo Open Dataset",
+    "year": 2019,
+    "path": "自动驾驶/Waymo Open Dataset.md"
+  },
+  {
+    "id": "2212.06817",
+    "category": "具身智能",
+    "institution": "Google Robotics",
+    "title": "RT-1: Robotics Transformer for Real-World Control at Scale",
+    "short": "RT-1",
+    "year": 2022,
+    "path": "具身智能/RT-1.md"
+  },
+  {
+    "id": "2307.15818",
+    "category": "具身智能",
+    "institution": "Google DeepMind",
+    "title": "RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control",
+    "short": "RT-2",
+    "year": 2023,
+    "path": "具身智能/RT-2.md"
+  },
+  {
+    "id": "2303.04137",
+    "category": "具身智能",
+    "institution": "哥伦比亚大学、MIT、Toyota Research Institute 等",
+    "title": "Diffusion Policy: Visuomotor Policy Learning via Action Diffusion",
+    "short": "Diffusion Policy",
+    "year": 2023,
+    "path": "具身智能/Diffusion Policy.md"
+  },
+  {
+    "id": "2406.09246",
+    "category": "具身智能",
+    "institution": "斯坦福大学、UC Berkeley、Google DeepMind 等",
+    "title": "OpenVLA: An Open-Source Vision-Language-Action Model",
+    "short": "OpenVLA",
+    "year": 2024,
+    "path": "具身智能/OpenVLA.md"
+  },
+  {
+    "id": "2410.24164",
+    "category": "具身智能",
+    "institution": "Physical Intelligence",
+    "title": "π_0: A Vision-Language-Action Flow Model for General Robot Control",
+    "short": "π0",
+    "year": 2024,
+    "path": "具身智能/π0.md"
+  },
+  {
+    "id": "2504.16054",
+    "category": "具身智能",
+    "institution": "Physical Intelligence",
+    "title": "π_0.5: a Vision-Language-Action Model with Open-World Generalization",
+    "short": "π0.5",
+    "year": 2025,
+    "path": "Pi05.md"
+  },
+  {
+    "id": "2503.14734",
+    "category": "具身智能",
+    "institution": "NVIDIA",
+    "title": "GR00T N1: An Open Foundation Model for Generalist Humanoid Robots",
+    "short": "GR00T N1",
+    "year": 2025,
+    "path": "具身智能/GR00T N1.md"
+  },
+  {
+    "id": "2503.20020",
+    "category": "具身智能",
+    "institution": "Google DeepMind",
+    "title": "Gemini Robotics: Bringing AI into the Physical World",
+    "short": "Gemini Robotics",
+    "year": 2025,
+    "path": "具身智能/Gemini Robotics.md"
+  },
+  {
+    "id": "2511.14759",
+    "category": "具身智能",
+    "institution": "Physical Intelligence",
+    "title": "π^*_0.6: a VLA That Learns From Experience",
+    "short": "π*0.6",
+    "year": 2025,
+    "path": "具身智能/π*0.6.md"
+  },
+  {
+    "id": "2606.11324",
+    "category": "具身智能",
+    "institution": "天津大学、腾讯混元",
+    "title": "Embodied-R1.5: Evolving Physical Intelligence via Embodied Foundation Models",
+    "short": "Embodied-R1.5",
+    "year": 2026,
+    "path": "具身智能/Embodied-R1.5.md"
+  },
+  {
+    "id": "1706.03762",
+    "category": "大模型",
+    "institution": "Google Brain、Google Research",
+    "title": "Attention Is All You Need",
+    "short": "Transformer",
+    "year": 2017,
+    "path": "Transformer.md"
+  },
+  {
+    "id": "2203.15556",
+    "category": "大模型",
+    "institution": "DeepMind",
+    "title": "Training Compute-Optimal Large Language Models",
+    "short": "Chinchilla",
+    "year": 2022,
+    "path": "Chinchilla.md"
+  },
+  {
+    "id": "2203.02155",
+    "category": "大模型",
+    "institution": "OpenAI",
+    "title": "Training language models to follow instructions with human feedback",
+    "short": "InstructGPT",
+    "year": 2022,
+    "path": "InstructGPT.md"
+  },
+  {
+    "id": "2212.08073",
+    "category": "大模型",
+    "institution": "Anthropic",
+    "title": "Constitutional AI: Harmlessness from AI Feedback",
+    "short": "Constitutional AI",
+    "year": 2022,
+    "path": "大模型/Constitutional AI.md"
+  },
+  {
+    "id": "2305.18290",
+    "category": "大模型",
+    "institution": "斯坦福大学",
+    "title": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+    "short": "DPO",
+    "year": 2023,
+    "path": "DPO.md"
+  },
+  {
+    "id": "2303.08774",
+    "category": "大模型",
+    "institution": "OpenAI",
+    "title": "GPT-4 Technical Report",
+    "short": "GPT-4",
+    "year": 2023,
+    "path": "大模型/GPT-4.md"
+  },
+  {
+    "id": "2412.19437",
+    "category": "大模型",
+    "institution": "DeepSeek",
+    "title": "DeepSeek-V3 Technical Report",
+    "short": "DeepSeek-V3",
+    "year": 2024,
+    "path": "DeepSeek-V3.md"
+  },
+  {
+    "id": "2501.12948",
+    "category": "大模型",
+    "institution": "DeepSeek",
+    "title": "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning",
+    "short": "DeepSeek-R1",
+    "year": 2025,
+    "path": "DeepSeek-R1.md"
+  },
+  {
+    "id": "2512.02556",
+    "category": "大模型",
+    "institution": "DeepSeek",
+    "title": "DeepSeek-V3.2: Pushing the Frontier of Open Large Language Models",
+    "short": "DeepSeek-V3.2",
+    "year": 2025,
+    "path": "大模型/DeepSeek-V3.2.md"
+  },
+  {
+    "id": "2505.09388",
+    "category": "大模型",
+    "institution": "阿里巴巴 Qwen 团队",
+    "title": "Qwen3 Technical Report",
+    "short": "Qwen3",
+    "year": 2025,
+    "path": "Qwen3.md"
+  },
+  {
+    "id": "2508.10925",
+    "category": "大模型",
+    "institution": "OpenAI",
+    "title": "gpt-oss-120b & gpt-oss-20b Model Card",
+    "short": "gpt-oss",
+    "year": 2025,
+    "path": "大模型/gpt-oss.md"
+  },
+  {
+    "id": "2507.13575",
+    "category": "大模型",
+    "institution": "Apple",
+    "title": "Apple Intelligence Foundation Language Models: Tech Report 2025",
+    "short": "Apple Foundation Models 2025",
+    "year": 2025,
+    "path": "大模型/Apple Foundation Models 2025.md"
+  },
+  {
+    "id": "2505.07062",
+    "category": "大模型",
+    "institution": "字节跳动 Seed",
+    "title": "Seed1.5-VL Technical Report",
+    "short": "Seed1.5-VL",
+    "year": 2025,
+    "path": "Seed1.5-VL.md"
+  },
+  {
+    "id": "2303.10845",
+    "category": "大模型",
+    "institution": "华为云",
+    "title": "PanGu-Sigma: Towards Trillion Parameter Language Model with Sparse Heterogeneous Computing",
+    "short": "PanGu-Σ",
+    "year": 2023,
+    "path": "大模型/PanGu-Σ.md"
+  },
+  {
+    "id": "2205.14135",
+    "category": "大模型",
+    "institution": "斯坦福大学、纽约州立大学布法罗分校",
+    "title": "FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness",
+    "short": "FlashAttention",
+    "year": 2022,
+    "path": "FlashAttention.md"
+  },
+  {
+    "id": "2603.20633",
+    "category": "大模型",
+    "institution": "字节跳动 Seed",
+    "title": "Seed1.8 Model Card: Towards Generalized Real-World Agency",
+    "short": "Seed1.8",
+    "year": 2026,
+    "path": "大模型/Seed1.8.md"
+  },
+  {
+    "id": "2603.00729",
+    "category": "大模型",
+    "institution": "阿里巴巴 Qwen 团队",
+    "title": "Qwen3-Coder-Next Technical Report",
+    "short": "Qwen3-Coder-Next",
+    "year": 2026,
+    "path": "大模型/Qwen3-Coder-Next.md"
+  },
+  {
+    "id": "2303.14189",
+    "category": "大模型",
+    "institution": "Apple",
+    "title": "FastViT: A Fast Hybrid Vision Transformer using Structural Reparameterization",
+    "short": "FastViT",
+    "year": 2023,
+    "path": "大模型/FastViT.md"
+  },
+  {
+    "id": "2610.11060",
+    "category": "自动驾驶",
+    "institution": "UCLA、NVIDIA、42dot、多伦多大学",
+    "title": "AffordDrive3D: Affordance-Aware World-Action Modeling with Spatial Understanding",
+    "short": "AffordDrive3D",
+    "year": 2026,
+    "path": "自动驾驶/AffordDrive3D.md"
+  },
+  {
+    "id": "2612.12009",
+    "category": "自动驾驶",
+    "institution": "本田研究院、东北大学、本田汽车",
+    "title": "Glance to Update, One Pass to Decide: Real-Time Vision-Language-Action Models for Autonomous Driving",
+    "short": "GlanceDrive",
+    "year": 2026,
+    "path": "自动驾驶/GlanceDrive.md"
+  },
+  {
+    "id": "2612.22137",
+    "category": "自动驾驶",
+    "institution": "东京大学、西安交通大学、引望智能、北京大学",
+    "title": "GaLaDrive: An Efficient World-Action Model in Semantic Gaussian Latent Space",
+    "short": "GaLaDrive",
+    "year": 2026,
+    "path": "自动驾驶/GaLaDrive.md"
+  },
+  {
+    "id": "2504.07866",
+    "category": "大模型",
+    "institution": "华为云",
+    "title": "Pangu Ultra: Pushing the Limits of Dense Large Language Models on Ascend NPUs",
+    "short": "Pangu Ultra",
+    "year": 2025,
+    "path": "大模型/Pangu Ultra.md"
+  },
+  {
+    "id": "anthropic-circuit-tracing",
+    "category": "大模型",
+    "institution": "Anthropic",
+    "title": "Circuit Tracing: Revealing Computational Graphs in Language Models",
+    "short": "Circuit Tracing",
+    "year": 2025,
+    "path": "大模型/Circuit Tracing.md",
+    "format": "html",
+    "download_url": "https://transformer-circuits.pub/2025/attribution-graphs/methods.html"
+  },
+  {
+    "id": "anthropic-biology",
+    "category": "大模型",
+    "institution": "Anthropic",
+    "title": "On the Biology of a Large Language Model",
+    "short": "On the Biology of a Large Language Model",
+    "year": 2025,
+    "path": "大模型/On the Biology of a Large Language Model.md",
+    "format": "html",
+    "download_url": "https://transformer-circuits.pub/2025/attribution-graphs/biology.html"
+  }
+]

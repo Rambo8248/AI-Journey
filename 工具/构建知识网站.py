@@ -45,6 +45,9 @@ def rewrite_links(content, src, current):
         if u.scheme or raw.startswith(("#", "//")):
             return m.group(0)
         target = (src.parent / unquote(u.path)).resolve()
+        if (target.parent == (ROOT / "09-论文精读" / "论文原文").resolve()
+                and target.suffix == ".pdf" and re.fullmatch(r"\d{4}\.\d{4,5}", target.stem)):
+            return 'href="https://arxiv.org/pdf/' + target.stem + '"'
         if target in mapping:
             dest = relative(mapping[target], current)
             if u.fragment:
@@ -73,6 +76,7 @@ for e in entries:
         return f'{number}. <span class="timeline-title">{title}</span>\n\n{bullets}\n\n'
     source = re.sub(r"(?m)^(\d+)\. 🟢 ([^\n]+)\n((?:[ ]+- [^\n]+\n?)+)",
                     timeline_block, e["raw"])
+    source = source.replace("[本地 PDF](", "[原文 PDF](")
     body = markdown.markdown(source, extensions=["tables", "fenced_code", "sane_lists"])
     body = rewrite_links(body, e["source"], e["path"])
     dest = OUT / e["path"]

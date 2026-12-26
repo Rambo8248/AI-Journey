@@ -11,3 +11,6 @@ __pycache__/
 # Generated website is rebuilt by GitHub Actions
 website/
 .DS_Store
+
+# Downloaded research papers stay local
+09-论文精读/论文原文/
