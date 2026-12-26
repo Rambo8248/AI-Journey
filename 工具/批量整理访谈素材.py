@@ -15,7 +15,7 @@ def collect(bv):
     folder = BASE / bv
     folder.mkdir(parents=True, exist_ok=True)
     url = "https://www.bilibili.com/video/" + bv
-    options = {"quiet": True, "no_warnings": True, "noplaylist": True,
+    options = {"quiet": True, "noprogress": True, "no_warnings": True, "noplaylist": True,
                "socket_timeout": 30, "retries": 2, "format": "bestaudio/best"}
     with YoutubeDL(options) as ydl:
         info = ydl.extract_info(url, download=False)
@@ -43,7 +43,7 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--workers", type=int, default=2)
     args = parser.parse_args()
-    catalog = (BASE / "技术访谈目录.md").read_text(encoding="utf-8")
+    catalog = (ROOT / "12-访谈整理/技术访谈目录.md").read_text(encoding="utf-8")
     ids = list(dict.fromkeys(re.findall(r"bilibili.com/video/(BV[0-9A-Za-z]+)", catalog)))
     with concurrent.futures.ThreadPoolExecutor(max_workers=args.workers) as pool:
         futures = {pool.submit(collect, bv): bv for bv in ids}

@@ -17,6 +17,7 @@ def main():
     p.add_argument("--stop-file", default="/tmp/ai-journey-downloads-done")
     p.add_argument("--threads", type=int, default=8)
     p.add_argument("--partition", default="0/1", help="并行分组编号，例如 0/3")
+    p.add_argument("--video", help="仅处理指定 BV 号")
     p.add_argument("--only-musk", action="store_true")
     p.add_argument("--exclude-musk", action="store_true")
     p.add_argument("--redo-musk-p6", action="store_true")
@@ -33,6 +34,8 @@ def main():
                        key=lambda f: (f.parent.name == "BV1rR4y157LC", f.stat().st_size))
         for media in audio:
             if sum(media.stem.encode("utf-8")) % total != part:
+                continue
+            if args.video and media.parent.name != args.video:
                 continue
             is_musk = media.parent.name == "BV1rR4y157LC"
             if (args.only_musk and not is_musk) or (args.exclude_musk and is_musk):
