@@ -21,6 +21,7 @@ def main():
     p.add_argument("--only-musk", action="store_true")
     p.add_argument("--exclude-musk", action="store_true")
     p.add_argument("--redo-musk-p6", action="store_true")
+    p.add_argument("--redo-musk-p7", action="store_true")
     args = p.parse_args()
     part, total = map(int, args.partition.split("/"))
     if not 0 <= part < total:
@@ -41,7 +42,7 @@ def main():
             if (args.only_musk and not is_musk) or (args.exclude_musk and is_musk):
                 continue
             output = media.with_suffix(".md")
-            redo = args.redo_musk_p6 and media.stem.endswith("-P06")
+            redo = (args.redo_musk_p6 and media.stem.endswith("-P06")) or (args.redo_musk_p7 and media.stem.endswith("-P07"))
             if (output.exists() and not redo) or media in failed:
                 continue
             try:
@@ -55,7 +56,7 @@ def main():
                 bv = media.parent.name
                 part_match = __import__("re").search(r"-P(\d+)$", media.stem)
                 part_no = int(part_match[1]) if part_match else 1
-                chinese_musk = {6, 7, 22, 23, 24, 27, 28}
+                chinese_musk = {6, 22, 23, 24, 27, 28}
                 language = "en" if bv == "BV1rR4y157LC" and part_no not in chinese_musk else "zh"
                 segments = model.transcribe(str(wav), language=language, translate=False)
                 lines = [f"[{s.t0 / 100:.1f}–{s.t1 / 100:.1f}] {s.text.strip()}" for s in segments]
