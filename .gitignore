@@ -1,0 +1,13 @@
+.venv-*/
+.tools/
+__pycache__/
+12-访谈整理/收集/**/*.m4a
+12-访谈整理/收集/**/*.wav
+12-访谈整理/收集/**/*.mp4
+
+# Local interview source media and transcripts
+12-访谈整理/收集/
+12-访谈整理/笔记/*.html
+# Generated website is rebuilt by GitHub Actions
+website/
+.DS_Store
