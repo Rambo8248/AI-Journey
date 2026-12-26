@@ -79,6 +79,17 @@ for e in entries:
     dest.parent.mkdir(parents=True, exist_ok=True)
     dest.write_text(layout(e["title"], '<article>' + body + '</article>', e["path"], entries, GROUPS), encoding="utf-8")
 
+for key, name in sorted(GROUPS.items()):
+    subset = [e for e in entries if e["group"] == key]
+    if not subset:
+        continue
+    current = f"topics/{key}.html"
+    items = "".join("<li>" + link(e, current) + "</li>" for e in subset)
+    content = "<article><h1>" + esc(name) + "</h1><ul>" + items + "</ul></article>"
+    dest = OUT / current
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    dest.write_text(layout(name, content, current, entries, GROUPS), encoding="utf-8")
+
 home = home_page(entries, GROUPS)
 (OUT / "index.html").write_text(layout("学习首页", home, "index.html", entries, GROUPS), encoding="utf-8")
 index = [{"path": e["path"], "title": e["title"], "group": GROUPS[e["group"]],

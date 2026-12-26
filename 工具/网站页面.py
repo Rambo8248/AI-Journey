@@ -59,7 +59,12 @@ def home_page(entries, groups):
         return path_url(e["path"])
     def find(key):
         return next((e for e in entries if e["group"] == key), None)
-    courses = [e for e in entries if e["group"] == "01"]
+    import re
+    courses = sorted(
+        [e for e in entries if e["group"] in {"01","02","03","04","05","06","07"}
+         and re.search(r"/\d{2}-", e["path"])],
+        key=lambda e: int(re.search(r"/(\d{2})-", e["path"])[1])
+    )
     paper = find("09")
     interview = find("12")
     start = href(courses[0]) if courses else "#library"
@@ -72,7 +77,7 @@ def home_page(entries, groups):
 <div class="hero-foot"><span>FIELD NOTES / 001</span><span>知识图谱 · 持续更新</span></div>
 </section>'''
     lesson_rows = ""
-    for i, e in enumerate(courses, 1):
+    for i, e in enumerate(courses[:6], 1):
         title = e["title"].split("：", 1)[-1]
         desc = "建立模型生成流程的整体认知" if i == 1 else "理解查询、键、值与注意力计算" if i == 2 else "阅读课程笔记"
         lesson_rows += f'''<a class="lesson-row" href="{href(e)}"><span class="lesson-num">{i:02}</span>
@@ -89,9 +94,9 @@ def home_page(entries, groups):
         subset = [e for e in entries if e["group"] == key]
         if not subset:
             continue
-        library += f'''<a class="topic" href="{href(subset[0])}"><span class="topic-id">{key}</span><strong>{escape(name)}</strong><small>{len(subset)} 篇</small><span>↗</span></a>'''
+        library += f'''<a class="topic" href="topics/{key}.html"><span class="topic-id">{key}</span><strong>{escape(name)}</strong><small>{len(subset)} 篇</small><span>↗</span></a>'''
     return f'''<div class="home-content">{hero}
-<div class="section-heading" id="courses"><div><p class="kicker">01 / LEARNING PATH</p><h2>从基础开始</h2></div><a href="#library">浏览全部主题 →</a></div>
+<div class="section-heading" id="courses"><div><p class="kicker">01 / LEARNING PATH</p><h2>从基础开始</h2></div><a href="docs/学习路线.html">查看完整学习路线 →</a></div>
 <div class="home-grid"><section class="lesson-list">{lesson_rows}</section><div class="feature-stack" id="interviews">{side}</div></div>
 <div class="section-heading" id="library"><div><p class="kicker">02 / KNOWLEDGE INDEX</p><h2>知识图谱</h2></div><span class="section-meta">{len(entries)} 篇文档</span></div>
 <div class="topic-grid">{library}</div></div>'''
