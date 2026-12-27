@@ -22,7 +22,7 @@ def layout(title, content, current, entries, groups):
     home = current == "index.html"
     nav = "".join(
         f'<a href="{root}index.html#{anchor}">{label}</a>'
-        for anchor, label in [("courses", "课程"), ("papers", "论文"), ("interviews", "访谈"), ("library", "知识图谱")]
+        for anchor, label in [("courses", "课程"), ("papers", "论文"), ("interviews", "访谈"), ("history", "AI 历史"), ("library", "知识图谱")]
     )
     sidebar = ""
     if not home:
@@ -98,5 +98,6 @@ def home_page(entries, groups):
     return f'''<div class="home-content">{hero}
 <div class="section-heading" id="courses"><div><p class="kicker">01 / LEARNING PATH</p><h2>从基础开始</h2></div><a href="docs/学习路线.html">查看完整学习路线 →</a></div>
 <div class="home-grid"><section class="lesson-list">{lesson_rows}</section><div class="feature-stack" id="interviews">{side}</div></div>
+<div class="section-heading" id="history"><div><p class="kicker">HISTORY / AI</p><h2>AI 历史</h2></div><a href="topics/13.html">浏览历史专题 →</a></div>
 <div class="section-heading" id="library"><div><p class="kicker">02 / KNOWLEDGE INDEX</p><h2>知识图谱</h2></div><span class="section-meta">{len(entries)} 篇文档</span></div>
 <div class="topic-grid">{library}</div></div>'''
